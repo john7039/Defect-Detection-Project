@@ -1,0 +1,13 @@
+data/
+archive/
+__pycache__/
+*.pyc
+saved_models/
+*.pth
+.DS_Store
+Thumbs.db
+venv/
+env/
+.env
+.ipynb_checkpoints
+*/.ipynb_checkpoints/**.zip
